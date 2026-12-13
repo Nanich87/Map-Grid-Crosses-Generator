@@ -22,7 +22,9 @@ Map Grid Crosses Generator is an Autodesk® AutoCAD® add-in application that ma
 
 ### License
 
-Code by Nanko Geshkov. Copyright © 2016-2020 Nanko Geshkov [https://discord.com/invite/8eSguT6](Discord)
+[MIT](LICENSE). Copyright © 2016–2020 Nanko Geshkov
+
+The files in `ObjectArx` (`AcCoreMgd.dll`, `AcDbMgd.dll`) belong to Autodesk and are not covered by this license.
 
 ### Any questions, comments or additions?
 
