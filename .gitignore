@@ -250,3 +250,6 @@ paket-files/
 # JetBrains Rider
 .idea/
 *.sln.iml
+
+# Autodesk libraries: not redistributable, copy them from AutoCAD or the ObjectARX SDK
+ObjectArx/
